@@ -1,0 +1,6 @@
+/build/
+/build.log
+/result
+/result-*
+__pycache__/
+*.pyc
